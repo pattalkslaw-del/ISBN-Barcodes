@@ -1,0 +1,17 @@
+{
+  "name": "ISBN Barcode Pro",
+  "short_name": "ISBN Pro",
+  "description": "Professional ISBN barcode generator for homelab environments.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3209/3209931.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "requestFramePermissions": []
+}
